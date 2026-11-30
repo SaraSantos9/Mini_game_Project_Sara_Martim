@@ -1,0 +1,26 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI/ArcherFortune.uss?fileID=7433441132597879392&amp;guid=630114baf6e6ec94cb405c180839fb09&amp;type=3#ArcherFortune"/>
+
+     <ui:VisualElement name="MainMenu" class="screen">
+        <ui:Label text="ARCHER'S FORTUNE" class="title"/>
+        <ui:Label text="A dark world. A fortune to find." class="subtitle"/>
+
+        <ui:Button name="StartButton" text="START" class="menu-button"/>
+        <ui:Button name="CreditsButton" text="CREDITS" class="menu-button"/>
+        <ui:Button name="MainExitButton" text="EXIT" class="menu-button"/>
+    </ui:VisualElement>
+
+    <ui:VisualElement name="PauseMenu" class="screen hidden">
+        <ui:Label text="PAUSED" class="title"/>
+        <ui:Button name="ContinueButton" text="CONTINUE" class="menu-button"/>
+        <ui:Button name="PauseExitButton" text="EXIT" class="menu-button"/>
+    </ui:VisualElement>
+
+    <ui:VisualElement name="CreditsMenu" class="screen hidden">
+        <ui:Label text="CREDITS" class="title"/>
+        <ui:Label text="Sara Santos" class="credit-name"/>
+        <ui:Label text="Martim Carvalho" class="credit-name"/>
+        <ui:Button name="CloseCreditsButton" text="X" class="close-button"/>
+    </ui:VisualElement>
+
+</ui:UXML>

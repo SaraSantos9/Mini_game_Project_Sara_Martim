@@ -1,0 +1,58 @@
+VisualElement {}
+
+
+.screen {
+    flex-grow: 1;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(15, 10, 12, 0.88);
+}
+
+.hidden {
+    display: none;
+}
+
+.title {
+    font-size: 48px;
+    color: rgb(218, 183, 124);
+    -unity-font-style: bold;
+    margin-bottom: 30px;
+}
+
+.subtitle {
+    color: rgb(220, 195, 160);
+    font-size: 18px;
+    margin-bottom: 35px;
+}
+
+.menu-button {
+    width: 280px;
+    height: 65px;
+    margin: 10px;
+    background-color: rgb(35, 29, 25);
+    color: rgb(225, 194, 145);
+    border-width: 2px;
+    border-color: rgb(157, 117, 65);
+    font-size: 22px;
+}
+
+.menu-button:hover {
+    background-color: rgb(85, 55, 35);
+}
+
+.close-button {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    width: 55px;
+    height: 55px;
+    background-color: rgb(35, 29, 25);
+    color: rgb(225, 194, 145);
+    font-size: 25px;
+}
+
+.credit-name {
+    font-size: 25px;
+    color: rgb(225, 194, 145);
+    margin: 15px;
+}

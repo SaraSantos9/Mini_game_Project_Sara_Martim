@@ -3,6 +3,7 @@ using UnityEngine.InputSystem;
 
 public class Movement : MonoBehaviour
 {
+    public MenuController menuController;
     [SerializeField] private Transform cameraTransform;
     [SerializeField] private bool faceMoveDirection;
     [SerializeField] private float Speed = 5f;
@@ -68,6 +69,15 @@ public class Movement : MonoBehaviour
 
         if (moveInput != Vector2.zero)
     Debug.Log($"movement: {movement}, velocity: {rb.linearVelocity}");
+
+      
     }
-   
+    public void OnPause(InputValue value)
+    {
+        if (value.isPressed)
+        {
+            menuController.PauseGame();
+        }
+    }
+
 }
