@@ -1,26 +1,21 @@
 <ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
     <Style src="project://database/Assets/UI/ArcherFortune.uss?fileID=7433441132597879392&amp;guid=630114baf6e6ec94cb405c180839fb09&amp;type=3#ArcherFortune"/>
-
-     <ui:VisualElement name="MainMenu" class="screen">
-        <ui:Label text="ARCHER'S FORTUNE" class="title"/>
-        <ui:Label text="A dark world. A fortune to find." class="subtitle"/>
-
-        <ui:Button name="StartButton" text="START" class="menu-button"/>
-        <ui:Button name="CreditsButton" text="CREDITS" class="menu-button"/>
-        <ui:Button name="MainExitButton" text="EXIT" class="menu-button"/>
+    <ui:VisualElement name="MainMenu" class="screen" style="font-size: 60px;">
+        <ui:Label text="ARCHER&apos;S FORTUNE" class="title" style="-unity-font-definition: url(&quot;project://database/Assets/UI/fonts/JimNightshade-Regular.ttf?fileID=12800000&amp;guid=9ae28614ced0d0249aced32c74cbedaf&amp;type=3#JimNightshade-Regular&quot;); font-size: 95px;"/>
+        <ui:Label text="A dark world. A fortune to find." class="subtitle" style="-unity-font-definition: resource(&quot;FlatSkin/Font/Roboto-MediumItalic&quot;); font-size: 50px;"/>
+        <ui:Button name="StartButton" text="START" class="menu-button" style="-unity-font-definition: url(&quot;project://database/Assets/UI/fonts/JimNightshade-Regular.ttf?fileID=12800000&amp;guid=9ae28614ced0d0249aced32c74cbedaf&amp;type=3#JimNightshade-Regular&quot;); font-size: 60px; width: 305px; height: 90px;"/>
+        <ui:Button name="CreditsButton" text="CREDITS" class="menu-button" style="-unity-font-definition: url(&quot;project://database/Assets/UI/fonts/JimNightshade-Regular.ttf?fileID=12800000&amp;guid=9ae28614ced0d0249aced32c74cbedaf&amp;type=3#JimNightshade-Regular&quot;); font-size: 60px; width: 305px; height: 90px;"/>
+        <ui:Button name="MainExitButton" text="EXIT" class="menu-button" style="-unity-font-definition: url(&quot;project://database/Assets/UI/fonts/JimNightshade-Regular.ttf?fileID=12800000&amp;guid=9ae28614ced0d0249aced32c74cbedaf&amp;type=3#JimNightshade-Regular&quot;); font-size: 60px; width: 305px; height: 90px;"/>
     </ui:VisualElement>
-
-    <ui:VisualElement name="PauseMenu" class="screen hidden">
-        <ui:Label text="PAUSED" class="title"/>
-        <ui:Button name="ContinueButton" text="CONTINUE" class="menu-button"/>
-        <ui:Button name="PauseExitButton" text="EXIT" class="menu-button"/>
+    <ui:VisualElement name="PauseMenu" class="screen hidden" style="font-size: 30px;">
+        <ui:Label text="PAUSED" class="title" style="-unity-font-definition: url(&quot;project://database/Assets/UI/fonts/JimNightshade-Regular.ttf?fileID=12800000&amp;guid=9ae28614ced0d0249aced32c74cbedaf&amp;type=3#JimNightshade-Regular&quot;); font-size: 90px;"/>
+        <ui:Button name="ContinueButton" text="CONTINUE" class="menu-button" style="-unity-font-definition: url(&quot;project://database/Assets/UI/fonts/PirataOne-Regular.ttf?fileID=12800000&amp;guid=c66004ffb24afe349b32a2fecda0b180&amp;type=3#PirataOne-Regular&quot;); font-size: 60px; width: 285px; height: 70px;"/>
+        <ui:Button name="PauseExitButton" text="EXIT" class="menu-button" style="-unity-font-definition: url(&quot;project://database/Assets/UI/fonts/PirataOne-Regular.ttf?fileID=12800000&amp;guid=c66004ffb24afe349b32a2fecda0b180&amp;type=3#PirataOne-Regular&quot;); font-size: 60px; width: 285px; height: 70px;"/>
     </ui:VisualElement>
-
-    <ui:VisualElement name="CreditsMenu" class="screen hidden">
-        <ui:Label text="CREDITS" class="title"/>
-        <ui:Label text="Sara Santos" class="credit-name"/>
-        <ui:Label text="Martim Carvalho" class="credit-name"/>
-        <ui:Button name="CloseCreditsButton" text="X" class="close-button"/>
+    <ui:VisualElement name="CreditsMenu" class="screen hidden" style="font-size: 30px;">
+        <ui:Label text="CREDITS" class="title" style="-unity-font-definition: url(&quot;project://database/Assets/UI/fonts/JimNightshade-Regular.ttf?fileID=12800000&amp;guid=9ae28614ced0d0249aced32c74cbedaf&amp;type=3#JimNightshade-Regular&quot;); font-size: 90px;"/>
+        <ui:Label text="Sara Santos" class="credit-name" style="-unity-font-definition: url(&quot;project://database/Assets/UI/fonts/PirataOne-Regular.ttf?fileID=12800000&amp;guid=c66004ffb24afe349b32a2fecda0b180&amp;type=3#PirataOne-Regular&quot;); font-size: 60px;"/>
+        <ui:Label text="Martim Carvalho" class="credit-name" style="-unity-font-definition: url(&quot;project://database/Assets/UI/fonts/PirataOne-Regular.ttf?fileID=12800000&amp;guid=c66004ffb24afe349b32a2fecda0b180&amp;type=3#PirataOne-Regular&quot;); font-size: 60px;"/>
+        <ui:Button name="CloseCreditsButton" text="X" class="close-button" style="font-size: 50px; width: 100px; height: 100px; -unity-font-definition: url(&quot;project://database/Assets/UI/fonts/JimNightshade-Regular.ttf?fileID=12800000&amp;guid=9ae28614ced0d0249aced32c74cbedaf&amp;type=3#JimNightshade-Regular&quot;);"/>
     </ui:VisualElement>
-
 </ui:UXML>
