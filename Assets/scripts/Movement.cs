@@ -7,13 +7,15 @@ public class Movement : MonoBehaviour
     [SerializeField] private Transform cameraTransform;
     [SerializeField] private bool faceMoveDirection;
     [SerializeField] private float Speed = 5f;
+    [SerializeField] private float sprintMultiplier = 1.8f;
 
-
-     private Animator animator;
+    private Animator animator;
 
     private Rigidbody rb;
     private Vector2 moveInput;
-    
+
+    private bool isSprinting;
+
     void Awake()
     {
         rb = GetComponent<Rigidbody>();
@@ -34,9 +36,16 @@ public class Movement : MonoBehaviour
         if (animator == null) return;
 
         //Convert movement input into a speed value (0 when idle, >0 when moving)
-        float currentSpeed = new Vector3(moveInput.x, 0f, moveInput.y).magnitude;
+        //float currentSpeed = new Vector3(moveInput.x, 0f, moveInput.y).magnitude;
 
-        animator.SetFloat("Speed", currentSpeed);
+       // animator.SetFloat("Speed", currentSpeed);
+
+        float inputMagnitude = new Vector3(moveInput.x, 0f, moveInput.y).magnitude;
+
+        
+        float currentSpeed = inputMagnitude * (isSprinting ? 2f : 1f);
+
+        animator.SetFloat("Speed", currentSpeed, 0.1f, Time.fixedDeltaTime);
     }
 
 
@@ -55,8 +64,12 @@ public class Movement : MonoBehaviour
 
         Vector3 velocity = rb.linearVelocity;
 
-        velocity.x = movement.x * Speed;
-        velocity.z = movement.z * Speed;
+        //velocity.x = movement.x * Speed;
+        //velocity.z = movement.z * Speed;
+        float targetSpeed = isSprinting ? Speed * sprintMultiplier : Speed;
+
+        velocity.x = movement.x * targetSpeed;
+        velocity.z = movement.z * targetSpeed;
 
         rb.linearVelocity = velocity;
 
@@ -68,16 +81,21 @@ public class Movement : MonoBehaviour
         UpdateAnimator();
 
         if (moveInput != Vector2.zero)
-    Debug.Log($"movement: {movement}, velocity: {rb.linearVelocity}");
+       Debug.Log($"movement: {movement}, velocity: {rb.linearVelocity}");
 
       
     }
-    public void OnPause(InputValue value)
+    public void OnPause(InputAction.CallbackContext context)
     {
-        if (value.isPressed)
+        if (context.performed)
         {
             menuController.PauseGame();
         }
+    }
+    public void Sprint(InputAction.CallbackContext context)
+    {
+        if (context.performed) isSprinting = true;
+        else if (context.canceled) isSprinting = false;
     }
 
 }
